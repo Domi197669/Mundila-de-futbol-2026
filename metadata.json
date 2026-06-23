@@ -1,0 +1,8 @@
+{
+  "name": "Mundial 2026",
+  "description": "Sigue el Mundial 2026 en tiempo real: partidos, VAR, goles, estadísticas de jugadores, estadios y noticias al minuto con alertas en vivo.",
+  "requestFramePermissions": [
+    "android.permission.POST_NOTIFICATIONS"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
